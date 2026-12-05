@@ -1,5 +1,5 @@
 {
- "key": "b23a0e7d",
+ "key": "b5cc0a40",
  "stars": 7,
  "contributions": 113,
  "repos": 15,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "JavaScript",
-   541033
+   626635
   ],
   [
    "Rust",
@@ -18,16 +18,16 @@
    265362
   ],
   [
+   "Kotlin",
+   42109
+  ],
+  [
    "CSS",
    31839
   ],
   [
-   "Kotlin",
-   23015
-  ],
-  [
    "HTML",
-   17808
+   17999
   ],
   [
    "Python",
@@ -138,9 +138,13 @@
    {
     "c": 1,
     "day": 4,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 5,
+    "today": true
+   }
   ]
  ],
  "streak": {
